@@ -1,0 +1,215 @@
+[0m17:48:15.941852 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021BEBCBCEF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021BEBB04380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021BEB634D10>]}
+
+
+============================== 17:48:15.957720 | d1f6db45-c265-40d9-a6a6-ffcd8bc3c72e ==============================
+[0m17:48:15.957720 [info ] [MainThread]: Running with dbt=1.11.11
+[0m17:48:15.957720 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\cyril\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt init olist_analytics', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:48:15.975057 [debug] [MainThread]: Starter project path: C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\venv\Lib\site-packages\dbt\include\starter_project
+[0m17:48:15.989570 [info ] [MainThread]: 
+Your new dbt project "olist_analytics" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:48:15.994593 [info ] [MainThread]: Setting up your profile.
+[0m17:49:21.476195 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m17:49:21.477944 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m17:49:21.479888 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m17:55:35.103929 [info ] [MainThread]: Profile olist_analytics written to C:\Users\cyril\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m17:55:35.121187 [debug] [MainThread]: Command `dbt init` succeeded at 17:55:35.121187 after 439.38 seconds
+[0m17:55:35.121187 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021BE8512570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021BEE65DEE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021BEE2680B0>]}
+[0m17:55:35.124694 [debug] [MainThread]: Flushing usage events
+[0m17:55:36.326551 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:14:17.869909 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6CBE7050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6B36FBC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6B36F260>]}
+
+
+============================== 18:14:17.888451 | 27794934-39a9-4455-b0fb-ab006b0a3ee5 ==============================
+[0m18:14:17.888451 [info ] [MainThread]: Running with dbt=1.11.11
+[0m18:14:17.889451 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\cyril\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:14:17.917006 [info ] [MainThread]: dbt version: 1.11.11
+[0m18:14:17.917355 [info ] [MainThread]: python version: 3.12.10
+[0m18:14:17.917355 [info ] [MainThread]: python path: C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\venv\Scripts\python.exe
+[0m18:14:17.918383 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m18:14:17.920542 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.bigquery'
+[0m18:14:18.500032 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:14:18.500365 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:14:18.500365 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:14:18.533755 [info ] [MainThread]: Using profiles dir at C:\Users\cyril\.dbt
+[0m18:14:18.546562 [info ] [MainThread]: Using profiles.yml file at C:\Users\cyril\.dbt\profiles.yml
+[0m18:14:18.546562 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\dbt_project.yml
+[0m18:14:18.546562 [info ] [MainThread]: Configuration:
+[0m18:14:18.546562 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m18:14:18.546562 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:14:18.546562 [info ] [MainThread]: Required dependencies:
+[0m18:14:18.546562 [debug] [MainThread]: Executing "git --help"
+[0m18:14:18.593132 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m18:14:18.593132 [debug] [MainThread]: STDERR: "b''"
+[0m18:14:18.593132 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m18:14:18.593132 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m18:14:18.593132 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m18:14:18.593132 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ecopulse_dbt", target "dev" invalid: Runtime Error
+    Could not find adapter type bigquery!
+
+
+[0m18:14:18.593132 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\dbt_project.yml> not found
+
+[0m18:14:18.593132 [debug] [MainThread]: Command `dbt debug` failed at 18:14:18.593132 after 0.87 seconds
+[0m18:14:18.593132 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6CCA1580>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6F001AC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F6EEABF80>]}
+[0m18:14:18.593132 [debug] [MainThread]: Flushing usage events
+[0m18:14:19.393566 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:20:18.616879 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED43CD8980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED43F9F230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED40442C00>]}
+
+
+============================== 18:20:18.616879 | 37d8a16b-0df0-43c1-88e1-8c17c9132fa4 ==============================
+[0m18:20:18.616879 [info ] [MainThread]: Running with dbt=1.11.11
+[0m18:20:18.616879 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\cyril\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:20:18.632569 [info ] [MainThread]: dbt version: 1.11.11
+[0m18:20:18.632569 [info ] [MainThread]: python version: 3.12.10
+[0m18:20:18.641704 [info ] [MainThread]: python path: C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\venv\Scripts\python.exe
+[0m18:20:18.642378 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m18:20:18.645414 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.bigquery'
+[0m18:20:18.885978 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:20:18.885978 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:20:18.885978 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:20:18.933351 [info ] [MainThread]: Using profiles dir at C:\Users\cyril\.dbt
+[0m18:20:18.933351 [info ] [MainThread]: Using profiles.yml file at C:\Users\cyril\.dbt\profiles.yml
+[0m18:20:18.945297 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\dbt_project.yml
+[0m18:20:18.945297 [info ] [MainThread]: Configuration:
+[0m18:20:18.945297 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m18:20:18.945297 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:20:18.945297 [info ] [MainThread]: Required dependencies:
+[0m18:20:18.945297 [debug] [MainThread]: Executing "git --help"
+[0m18:20:18.991785 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m18:20:18.991785 [debug] [MainThread]: STDERR: "b''"
+[0m18:20:18.991785 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m18:20:18.992785 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m18:20:18.992785 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m18:20:18.993776 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ecopulse_dbt", target "dev" invalid: Runtime Error
+    Could not find adapter type bigquery!
+
+
+[0m18:20:18.993776 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\dbt_project.yml> not found
+
+[0m18:20:18.994769 [debug] [MainThread]: Command `dbt debug` failed at 18:20:18.994769 after 0.56 seconds
+[0m18:20:18.994769 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED462A6FF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED46570500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ED45E1E930>]}
+[0m18:20:18.994769 [debug] [MainThread]: Flushing usage events
+[0m18:20:19.685687 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:21:44.771870 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D9C333D130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D9C0392C00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D9C3167EC0>]}
+
+
+============================== 18:21:44.787262 | fb4fa1ef-e9e6-4df5-b9be-13db05cf5e50 ==============================
+[0m18:21:44.787262 [info ] [MainThread]: Running with dbt=1.11.11
+[0m18:21:44.787262 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\cyril\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:21:44.797146 [info ] [MainThread]: dbt version: 1.11.11
+[0m18:21:44.797146 [info ] [MainThread]: python version: 3.12.10
+[0m18:21:44.797146 [info ] [MainThread]: python path: C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\venv\Scripts\python.exe
+[0m18:21:44.801756 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m18:21:44.804620 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.bigquery'
+[0m18:21:45.060740 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:21:45.060740 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:21:45.060740 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:21:45.097571 [info ] [MainThread]: Using profiles dir at C:\Users\cyril\.dbt
+[0m18:21:45.097571 [info ] [MainThread]: Using profiles.yml file at C:\Users\cyril\.dbt\profiles.yml
+[0m18:21:45.097571 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\dbt_project.yml
+[0m18:21:45.097571 [info ] [MainThread]: Configuration:
+[0m18:21:45.097571 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m18:21:45.097571 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:21:45.097571 [info ] [MainThread]: Required dependencies:
+[0m18:21:45.097571 [debug] [MainThread]: Executing "git --help"
+[0m18:21:45.130445 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m18:21:45.130445 [debug] [MainThread]: STDERR: "b''"
+[0m18:21:45.130445 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m18:21:45.130445 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m18:21:45.130445 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m18:21:45.130445 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ecopulse_dbt", target "dev" invalid: Runtime Error
+    Could not find adapter type bigquery!
+
+
+[0m18:21:45.130445 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\dbt_project.yml> not found
+
+[0m18:21:45.130445 [debug] [MainThread]: Command `dbt debug` failed at 18:21:45.130445 after 0.47 seconds
+[0m18:21:45.130445 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D9C5C12720>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D9C5B25700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D9C617FFE0>]}
+[0m18:21:45.130445 [debug] [MainThread]: Flushing usage events
+[0m18:21:45.788418 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:18:27.603842 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257EFAB8CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257EFA1A720>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257EFCC90A0>]}
+
+
+============================== 11:18:27.613415 | cafca662-4e0a-43ac-b44d-05e770921f81 ==============================
+[0m11:18:27.613415 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:18:27.613415 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\cyril\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:18:27.647158 [info ] [MainThread]: dbt version: 1.11.11
+[0m11:18:27.647158 [info ] [MainThread]: python version: 3.12.10
+[0m11:18:27.647158 [info ] [MainThread]: python path: C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\venv\Scripts\python.exe
+[0m11:18:27.647158 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m11:18:27.663899 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.bigquery'
+[0m11:18:29.062590 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:18:29.062590 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:18:29.062590 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:18:29.109878 [info ] [MainThread]: Using profiles dir at C:\Users\cyril\.dbt
+[0m11:18:29.109878 [info ] [MainThread]: Using profiles.yml file at C:\Users\cyril\.dbt\profiles.yml
+[0m11:18:29.109878 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\dbt_project.yml
+[0m11:18:29.109878 [info ] [MainThread]: Configuration:
+[0m11:18:29.109878 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m11:18:29.109878 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:18:29.109878 [info ] [MainThread]: Required dependencies:
+[0m11:18:29.109878 [debug] [MainThread]: Executing "git --help"
+[0m11:18:29.269787 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:18:29.269787 [debug] [MainThread]: STDERR: "b''"
+[0m11:18:29.269787 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:18:29.269787 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m11:18:29.269787 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m11:18:29.269787 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ecopulse_dbt", target "dev" invalid: Runtime Error
+    Could not find adapter type bigquery!
+
+
+[0m11:18:29.269787 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\dbt_project.yml> not found
+
+[0m11:18:29.276468 [debug] [MainThread]: Command `dbt debug` failed at 11:18:29.269787 after 1.86 seconds
+[0m11:18:29.276468 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257EFC4B3E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257F270EED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257F268C350>]}
+[0m11:18:29.276468 [debug] [MainThread]: Flushing usage events
+[0m11:18:29.979879 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:04:49.283872 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000172FF9E57F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017282A135F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017282A10D10>]}
+
+
+============================== 20:04:49.299578 | b7fa0238-f47f-45d1-82f7-cd2f41ba2208 ==============================
+[0m20:04:49.299578 [info ] [MainThread]: Running with dbt=1.11.11
+[0m20:04:49.299578 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\cyril\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt docs generate', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:04:49.299578 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\cyril\OneDrive\Bureau\Olist-Data-Analysis\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m20:04:49.299578 [debug] [MainThread]: Command `dbt docs generate` failed at 20:04:49.299578 after 0.21 seconds
+[0m20:04:49.299578 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000172839EA9F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017282EF5D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017282EF4D70>]}
+[0m20:04:49.299578 [debug] [MainThread]: Flushing usage events
+[0m20:04:50.105218 [debug] [MainThread]: An error was encountered while trying to flush usage events
