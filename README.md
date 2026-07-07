@@ -2,6 +2,8 @@
 
 Pipeline ELT complet transformant les données brutes d'un marketplace e-commerce brésilien (Olist) en tables analytiques prêtes pour la BI : segmentation client, performance des ventes, fiabilité de livraison.
 
+Projet réalisé en suivant le tutoriel *" DBT Tutorial Course | End-To-End Project"* (JULIEN SERRE Le decordeur), complété par ma propre documentation et compréhension des concepts
+
 ## 🎯 Objectif métier
 
 Répondre à des questions business concrètes à partir des données de commandes Olist :
@@ -166,7 +168,3 @@ dbt docs serve
 ## ⚠️ Sécurité
 
 Les identifiants AWS et Snowflake utilisés pendant le développement ne sont jamais commités. Configuration via `profiles.yml` (exclu du versioning par `.gitignore`) et variables d'environnement.
-
-## 📚 Pour en savoir plus
-
-Voir [LEARNING_JOURNAL.md](./LEARNING_JOURNAL.md) pour le détail de ma démarche d'apprentissage sur ce projet.
